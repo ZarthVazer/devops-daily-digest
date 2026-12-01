@@ -10,7 +10,7 @@ I use it to keep track of version upgrades for my own projects (Terraform, Kuber
 ## Latest report
 
 <!-- LATEST:START -->
-**2026-11-30** — no new releases. [Full report](reports/2026/11/2026-11-30.md)
+**2026-12-01** — Ansible, Trivy. [Full report](reports/2026/12/2026-12-01.md)
 <!-- LATEST:END -->
 
 All reports: [`reports/`](reports/)
