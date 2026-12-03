@@ -5,9 +5,9 @@
     "url": "https://github.com/ansible/ansible/releases/tag/v2.22.1"
   },
   "Argo CD": {
-    "published_at": "2026-11-24T16:53:09Z",
-    "tag": "v3.6.3",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.3"
+    "published_at": "2026-12-02T02:45:06Z",
+    "tag": "v3.6.4",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4"
   },
   "Docker (moby)": {
     "published_at": "2026-11-24T21:49:50Z",
@@ -35,9 +35,9 @@
     "url": "https://github.com/prometheus/prometheus/releases/tag/v3.16.0"
   },
   "Terraform": {
-    "published_at": "2026-11-11T11:56:51Z",
-    "tag": "v1.17.2",
-    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.2"
+    "published_at": "2026-12-02T13:43:10Z",
+    "tag": "v1.17.3",
+    "url": "https://github.com/hashicorp/terraform/releases/tag/v1.17.3"
   },
   "Trivy": {
     "published_at": "2026-12-01T10:54:41Z",
