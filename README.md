@@ -10,7 +10,7 @@ I use it to keep track of version upgrades for my own projects (Terraform, Kuber
 ## Latest report
 
 <!-- LATEST:START -->
-**2026-12-04** — containerd. [Full report](reports/2026/12/2026-12-04.md)
+**2026-12-05** — no new releases. [Full report](reports/2026/12/2026-12-05.md)
 <!-- LATEST:END -->
 
 All reports: [`reports/`](reports/)
