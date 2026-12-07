@@ -20,9 +20,9 @@
     "url": "https://github.com/grafana/grafana/releases/tag/v13.3.2"
   },
   "Helm": {
-    "published_at": "2026-11-13T04:53:35Z",
-    "tag": "v4.3.2",
-    "url": "https://github.com/helm/helm/releases/tag/v4.3.2"
+    "published_at": "2026-12-06T22:37:48Z",
+    "tag": "v4.3.3",
+    "url": "https://github.com/helm/helm/releases/tag/v4.3.3"
   },
   "Kubernetes": {
     "published_at": "2026-11-25T14:55:41Z",
