@@ -5,9 +5,9 @@
     "url": "https://github.com/ansible/ansible/releases/tag/v2.22.1"
   },
   "Argo CD": {
-    "published_at": "2026-12-02T02:45:06Z",
-    "tag": "v3.6.4",
-    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.4"
+    "published_at": "2026-12-10T00:04:47Z",
+    "tag": "v3.6.6",
+    "url": "https://github.com/argoproj/argo-cd/releases/tag/v3.6.6"
   },
   "Docker (moby)": {
     "published_at": "2026-11-24T21:49:50Z",
